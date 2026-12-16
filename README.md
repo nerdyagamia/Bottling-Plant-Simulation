@@ -6,9 +6,6 @@ An animated bottling plant built in LabVIEW. Enter the correct password on the o
 
 | | |
 |---|---|
-| **Course** | [fill in] |
-| **Student** | [fill in] |
-| **TA** | [fill in] |
 | **Main VI** | `Final_project.vi` |
 | **Built with** | LabVIEW 2025 Q3 (32-bit), LabVIEW DSC Module 2025 Q3 (32-bit) |
 
@@ -73,7 +70,7 @@ The DSC Module provides the 2D pipes, pumps and valve. If you have an installer 
 
 ### From the VI
 
-1. Open the main VI in LabVIEW 2025 Q3 (32-bit).
+1. Open `Final_project.vi` in LabVIEW 2025 Q3 (32-bit).
 2. Click **Run**.
 
 ### From the EXE
@@ -225,7 +222,7 @@ The pipes, pumps and valve are DSC 2D Controls. The bottle, robot arm, box, fork
 
 | Path | Description |
 |---|---|
-| `Final_project - Copy.vi` | Main VI (an identical copy of `Final_project.vi`) |
+| `Final_project.vi` | Main VI |
 | `Final_project/Application.exe` | Built executable |
 | `Final_project/Application.ini`, `Application.aliases` | Settings files used by the executable |
 | `screenshots/` | Images used in this README |
